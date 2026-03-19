@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love ❤️</title>
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Envelope Page -->
+    <div class="envelope-page" id="envelopePage">
+        <div class="sparkles">
+            <div class="sparkle" style="top: 10%; left: 20%; animation-delay: 0s;">✨</div>
+            <div class="sparkle" style="top: 30%; right: 25%; animation-delay: 0.5s;">✨</div>
+            <div class="sparkle" style="bottom: 20%; left: 30%; animation-delay: 1s;">✨</div>
+            <div class="sparkle" style="bottom: 40%; right: 15%; animation-delay: 1.5s;">✨</div>
+        </div>
+        
+        <div class="envelope-container" onclick="openEnvelope()">
+            <div class="envelope">
+                <div class="envelope-flap"></div>
+                <div class="ribbon"></div>
+                <div class="ribbon right"></div>
+                
+                <div class="envelope-body">
+                    <div class="romantic-text">
+                        To My<br>One True Love
+                    </div>
+                    <div class="small-hearts">
+                        ❤️ 💖 💝
+                    </div>
+                    <div class="wax-seal">
+                        💌
+                    </div>
+                    <div class="envelope-footer">
+                        With all my heart
+                    </div>
+                </div>
+                
+                <div class="heart-on-envelope">❤️</div>
+            </div>
+            <div class="open-text">
+                💕 I-click mo na, Mahal ko... 💕
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard" id="dashboard">
+        <nav class="navigation">
+            <ul class="nav-menu">
+                <li class="active" onclick="showSection('letter')">💌 Love Letter</li>
+                <li onclick="showSection('song')">🎵 Favorite Song</li>
+                <li onclick="showSection('gallery')">📸 Gallery</li>
+            </ul>
+        </nav>
+
+        <!-- Love Letter Section -->
+        <div id="letter" class="content-section active">
+            <div class="love-letter">
+                <h2>My Dearest Love,</h2>
+                <div class="letter-content">
+                    <p>Hello Mahal ako nga pala ito si Hak na Inlove Sayo😂</p>
+                    <p>Masaya ako dahil na kilala kita at dumating ka sa buhay ko kala ko nga wala na akong pag asa sayo sa tagal ko nag ka gusto sayo finally sinagot mona ako thank you sa lahat my Love❤️</p>
+                    <p>Ito lang masasabi ko hindi hindi ako mag sasawa mahalin ka dahil ikaw lang nag papasaya sakin araw at gabi marami pa akong gustong gawin kasama ka at gustong puntahan😊</p>
+                    <p>Sana na gustohan mo ginawa ko na ito para sayo I Love You mahal ko❤️</p>
+                    <div class="signature">Ang iyong Mahal, ❤️</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Favorite Song Section -->
+        <div id="song" class="content-section">
+            <div class="song-container">
+                <h2>Our Song</h2>
+                
+                <!-- Music Player -->
+                <div class="music-player-card">
+                    <div class="player-header">
+                        <div class="album-art">
+                            <div class="vinyl-record" id="vinylRecord">
+                                <div class="vinyl-label">❤️</div>
+                            </div>
+                        </div>
+                        
+                        <div class="song-info">
+                            <div class="now-playing">🎵 NOW PLAYING</div>
+                            <div class="song-title" id="currentSongTitle">Adore You</div>
+                            <div class="song-artist" id="currentSongArtist">Miley Cyrus</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Progress Bar -->
+                    <div class="progress-area">
+                        <div class="progress-bar" id="progressBar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="time-stamps">
+                            <span id="currentTime">0:00</span>
+                            <span id="duration">4:38</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Control Buttons -->
+                    <div class="control-buttons">
+                        <button class="control-btn" onclick="previousSong()">⏮️</button>
+                        <button class="control-btn play-btn" id="playPauseBtn" onclick="togglePlay()">▶️</button>
+                        <button class="control-btn" onclick="nextSong()">⏭️</button>
+                    </div>
+                    
+                    <!-- Volume Control -->
+                    <div class="volume-control">
+                        <span>🔊</span>
+                        <input type="range" class="volume-slider" id="volumeSlider" min="0" max="1" step="0.1" value="0.5">
+                    </div>
+                </div>
+                
+                <!-- Playlist -->
+                <div class="playlist">
+                    <h3>💕 Our Love Songs 💕</h3>
+                    <div class="playlist-songs" id="playlistSongs"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gallery Section -->
+        <div id="gallery" class="content-section">
+            <div class="gallery">
+                <h2>Ating Mga Alaala</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="image/love1.jpg" alt="Romantic sunset">
+                        <div class="gallery-overlay">I Love You ❤️</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/love2.jpg" alt="Couple walking">
+                        <div class="gallery-overlay">First Date 😳</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/love3.jpg" alt="Romantic dinner">
+                        <div class="gallery-overlay">First Date 😳</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/love4.jpg" alt="Flowers">
+                        <div class="gallery-overlay">First Date 😳</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/love5.jpg" alt="Couple kiss">
+                        <div class="gallery-overlay">First Date 😳</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/love6.jpg" alt="Couple holding hands">
+                        <div class="gallery-overlay">Me 🤝</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/love7.jpg" alt="Beach">
+                        <div class="gallery-overlay">My Love ❤️</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/love8.jpg" alt="Romantic dinner">
+                        <div class="gallery-overlay">First Date 😳</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/love9.jpg" alt="Couple">
+                        <div class="gallery-overlay">I Love You ❤️</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Link -->
+    <script src="script.js"></script>
+</body>
+</html>
